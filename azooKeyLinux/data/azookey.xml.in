@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component>
+  <name>dev.ensan.inputmethod.azooKey</name>
+  <description>azooKey</description>
+  <exec>@LIBEXECDIR@/ibus-engine-azookey --ibus</exec>
+  <version>@VERSION@</version>
+  <author>azooKey contributors</author>
+  <license>MIT</license>
+  <homepage>https://github.com/azooKey/azooKey-Desktop</homepage>
+  <textdomain>azookey</textdomain>
+  <engines>
+    <engine>
+      <name>azookey</name>
+      <language>ja</language>
+      <license>MIT</license>
+      <author>azooKey contributors</author>
+      <icon></icon>
+      <layout>default</layout>
+      <longname>azooKey</longname>
+      <description>azooKey (Japanese Input Method)</description>
+      <rank>80</rank>
+      <symbol>あ</symbol>
+    </engine>
+  </engines>
+</component>

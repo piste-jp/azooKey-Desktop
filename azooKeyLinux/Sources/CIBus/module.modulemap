@@ -1,0 +1,5 @@
+module CIBus [system] {
+    header "cibus.h"
+    link "ibus-1.0"
+    export *
+}
